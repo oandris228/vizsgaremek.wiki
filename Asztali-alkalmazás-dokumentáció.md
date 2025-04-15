@@ -8,7 +8,7 @@ A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat i
 * töltse le zip formátumban, vagy klónozza a repo web branch-ét
 * a kicsomagolt mappát nyissa meg egy kódszerkesztő programban és a .env example fájl-t .env-re nevezze át, majd az adja meg az adatbázis hivatkozását
 * nyissa meg a kicsomagolt mappát egy terminálban és írja be a következő parancsokat:
-`cd backend`
-`npm i` (ha más csomagkezelőt használ akkor kérem használja annak a megfelelőjét)
-`npx prisma db push`
-`npm run start` vagy `npm run start:debug`
+1. `cd backend`
+1. `npm i` (ha más csomagkezelőt használ akkor kérem használja annak a megfelelőjét)
+1. `npx prisma db push`
+1. `npm run start` vagy `npm run start:debug`
