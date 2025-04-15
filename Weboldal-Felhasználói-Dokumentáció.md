@@ -61,3 +61,6 @@ Az admin felületen az oldal vezetőinek lehetőségük van a termékek és felh
   - Az "Other" kategóriában megadott kép forrásfájt a `frontend/public` mappába kell helyezni a megjelenítéshez
   - Felhasználók esetében csak módosítás lehetséges
 - Ha nem használ teszt eseteket először regisztrálni kell egy felhasználót, majd az adatbázisban/vagy backend segítségével átírni a felhasználó "Role" tulajdonságát "Admin"-ra a felület eléréséhez.
+
+## Hibakezelés
+Forduljon informatikushoz/adminisztrátorhoz/fejlesztőhöz
