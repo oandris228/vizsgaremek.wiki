@@ -17,9 +17,10 @@ A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat i
 * töltse le zip formátumban, vagy klónozza a repo java-asztali branch-ét
 * a kicsomagolt mappát nyissa meg egy kódszerkesztő programban
 * menjen rá a file menü pontra ott válassza ki a project structure opciot majd menjen bele a librariesra és importálja mavenböl a
-> `org.openjfx:javafx-base:17.0.6`
-> `org.openjfx:javafx-base:win:17.0.6`
-> `org.openjfx:javafx-controls:17.0.6`
-> `org.openjfx:javafx-controls:win:17.0.6`
-> `org.openjfx:javafx-fxml:17.0.6`
-> `org.openjfx:javafx-graphics:17.0.6`
+> `org.openjfx:javafx-base:17.0.6`  
+> `org.openjfx:javafx-base:win:17.0.6`  
+> `org.openjfx:javafx-controls:17.0.6`  
+> `org.openjfx:javafx-controls:win:17.0.6`  
+> `org.openjfx:javafx-fxml:17.0.6`  
+> `org.openjfx:javafx-graphics:17.0.6`  
+> `com.konghq:unirest-java:3.14.5`
