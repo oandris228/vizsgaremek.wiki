@@ -1,10 +1,10 @@
-### Kezdés
+# Kezdés
 ## Az asztali alkalmazás elindításához a következő lépések szükségesek:
-# XAMPP elindítása
+### XAMPP elindítása
 ha nincs, telepítse le a XAMPP alkalmazást és indítsa el az Apache és a MySQL modulokat (ha másfajta adatbázis kezelő rendszert szeretne alkalmazni megvan rá a lehetőség, viszont ez a dokumentáció nem tér ki ezekre az esetekre és azt magától kell megoldania)
-# Adatbázis létrehozása és futtatása
+### Adatbázis létrehozása és futtatása
 A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat is szeretne használni, a backend futtatása előtt importálja be a dump sql fájl-t az adatbázis kezelőjébe.
-# Backend letöltése és futtatása
+### Backend letöltése és futtatása
 töltse le zip formátumban, vagy klónozza a repo web branch-ét
 a kicsomagolt mappát nyissa meg egy kódszerkesztő programban és a .env example fájl-t .env-re nevezze át, majd az adja meg az adatbázis hivatkozását
 nyissa meg a kicsomagolt mappát egy terminálban és írja be a következő parancsokat:
