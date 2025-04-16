@@ -44,6 +44,9 @@ A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat i
 * A forráskód a src/main/java mappában található
 * Az erőforrások a src/main/resources mappában
 
+***
+### Ha bármi egyéb problémaja lenne keresse **szankacsanad** fejlesztőt
+
 
 
 
