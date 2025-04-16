@@ -26,3 +26,15 @@ A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat i
 ### Indítás:
 
 * Az alkalmazás indítása után megjelenik a főképernyő, ott tud navigálni különböző táblák és formok közöztt
+
+## Fejlesztői dokumentáció
+### Projekt struktúra
+`vizsgaremek/
+├── src/
+│   ├── main/
+│   │   ├── java/            # Java forráskódok
+│   │   └── resources/       # Erőforrás fájlok
+│   └── test/                # Teszt kódok
+├── pom.xml                  # Maven konfiguráció
+└── README.md                # Alapvető projekt leírás`
+
