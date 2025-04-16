@@ -29,12 +29,23 @@ A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat i
 
 ## Fejlesztői dokumentáció
 ### Projekt struktúra
-vizsgaremek/
-├── src/
-│   ├── main/
-│   │   ├── java/            # Java forráskódok
-│   │   └── resources/       # Erőforrás fájlok
-│   └── test/                # Teszt kódok
-├── pom.xml                  # Maven konfiguráció
-└── README.md                # Alapvető projekt leírás
+* vizsgaremek/
+* ├── src/
+* │   ├── main/
+* │   │   ├── java/            # Java forráskódok
+* │   │   └── resources/       # Erőforrás fájlok
+* │   └── test/                # Teszt kódok
+* └──  pom.xml                 # Maven konfiguráció 
+
+### Függőségek
+* A projekt a pom.xml alapján hivja meg függőségeket (ne változtassa kivéve ha tudja mit csinál)
+
+### Kód módosítása:
+* A forráskód a src/main/java mappában található
+* Az erőforrások a src/main/resources mappában
+
+
+
+
+
 
