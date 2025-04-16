@@ -29,12 +29,12 @@ A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat i
 
 ## Fejlesztői dokumentáció
 ### Projekt struktúra
-`vizsgaremek/
+vizsgaremek/
 ├── src/
 │   ├── main/
 │   │   ├── java/            # Java forráskódok
 │   │   └── resources/       # Erőforrás fájlok
 │   └── test/                # Teszt kódok
 ├── pom.xml                  # Maven konfiguráció
-└── README.md                # Alapvető projekt leírás`
+└── README.md                # Alapvető projekt leírás
 
