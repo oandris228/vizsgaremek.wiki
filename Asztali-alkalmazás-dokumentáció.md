@@ -17,3 +17,12 @@ A Backend automatikusan legenerálja az adatbázist, viszont ha teszt adatokat i
 * töltse le zip formátumban, vagy klónozza a repo java-asztali branch-ét
 * a kicsomagolt mappát nyissa meg egy kódszerkesztő programban
 * végül futtassa le a HelloApplication.javat 
+
+## Felhasználói dokumentáció
+### Főbb funkciók
+* Adattáblák megtekintése és szerkesztése
+* A Form menüpontokkal új adatok felvétele
+
+### Indítás:
+
+* Az alkalmazás indítása után megjelenik a főképernyő, ott tud navigálni különböző táblák és formok közöztt
